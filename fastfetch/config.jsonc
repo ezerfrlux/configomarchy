@@ -1,0 +1,144 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "kitty",
+    "source": "~/.config/omarchy/branding/about1.png",
+    "padding": {
+      "top": 8,
+      "right": 2,
+      "left": 0 
+    }
+  },
+  "modules": [
+    "break",
+
+    {
+      "type": "custom",
+      "format": "\u001b[38;5;196m┌──────────────────────Hardware──────────────────────┐",
+    },
+    {
+      "type": "host",
+      "key": " PC",
+      "keyColor": "bright_red"
+    },
+    {
+      "type": "cpu",
+      "key": "│ ├",
+      "showPeCoreCount": true,
+      "keyColor": "bright_cyan"
+    },
+    {
+      "type": "gpu",
+      "key": "│ ├",
+      "detectionMethod": "pci",
+      "keyColor": "bright_cyan"
+    },
+    {
+      "type": "display",
+      "key": "│ ├󱄄",
+      "keyColor": "bright_cyan"
+    },
+    {
+      "type": "disk",
+      "key": "│ ├󰋊",
+      "keyColor": "bright_cyan"
+    },
+    {
+      "type": "memory",
+      "key": "│ ├",
+      "keyColor": "bright_cyan"
+    },
+    {
+      "type": "swap",
+      "key": "└ └󰓡 ",
+      "keyColor": "bright_cyan"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;5;196m└────────────────────────────────────────────────────┘"
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "\u001b[38;5;51m┌──────────────────────Software──────────────────────┐"
+    },
+    {
+      "type": "command",
+      "key": "\ue900 OS",
+      "keyColor": "bright_red",
+      "text": "version=$(omarchy-version); echo \"Omarchy $version\""
+    },
+    {
+      "type": "command",
+      "key": "│ ├󰘬",
+      "keyColor": "bright_red",
+      "text": "branch=$(omarchy-version-branch); echo \"$branch\""
+    },
+    {
+      "type": "kernel",
+      "key": "│ ├",
+      "keyColor": "bright_red"
+    },
+    {
+      "type": "wm",
+      "key": "│ ├",
+      "keyColor": "bright_red"
+    },
+    {
+      "type": "de",
+      "key": " DE",
+      "keyColor": "bright_red"
+    },
+    {
+      "type": "terminal",
+      "key": "│ ├",
+      "keyColor": "bright_red"
+    },
+    {
+      "type": "packages",
+      "key": "│ ├󰏖",
+      "keyColor": "bright_red"
+    },
+    {
+      "type": "wmtheme",
+      "key": "│ ├󰉼",
+      "keyColor": "bright_red"
+    },
+    {
+      "type": "command",
+      "key": "│ ├󰸌",
+      "keyColor": "bright_cyan",
+      "text": "theme=$(omarchy-theme-current); echo -e \"$theme \\e[38m●\\e[37m●\\e[36m●\\e[35m●\\e[34m●\\e[33m●\\e[32m●\\e[31m●\""
+    },
+    {
+      "type": "terminalfont",
+      "key": "└ └",
+      "keyColor": "bright_cyan"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;5;51m└────────────────────────────────────────────────────┘"
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "\u001b[38;5;201m┌────────────────────Uptime / Age────────────────────┐"
+    },
+    {
+      "type": "command",
+      "key": "󱦟 OS Age",
+      "keyColor": "bright_red",
+      "text": "birth_install=$(stat -c %W /); current=$(date +%s); time_progression=$((current - birth_install)); days_difference=$((time_progression / 86400)); echo $days_difference days"
+    },
+    {
+      "type": "uptime",
+      "key": "󱫐 Uptime",
+      "keyColor": "bright_red"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;5;201m└────────────────────────────────────────────────────┘"
+    },
+    "break"
+  ]
+}
